@@ -25,7 +25,3 @@ A full-stack expense and income tracker built with Node.js, Express, MongoDB Atl
 
 ## 5. Setup and Installation Instructions
 1. Clone the repository and open it in VS Code.
-2. Backend setup:
-   ```powershell
-   cd backend
-   npm install
